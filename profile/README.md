@@ -16,7 +16,7 @@
 [![Temp License](https://img.shields.io/badge/Temp%20License-2865E0?style=for-the-badge&logo=rocket&logoColor=white)](https://purchase.groupdocs.com/temporary-license)
 
 ## Latest Parser News & Updates
-* **NEW:** GroupDocs.Parser for Python via .NET 26.10: engine 26.8 with the .NET 10 runtime embedded, Python 3.5 - 3.14 on Windows, Linux and macOS (Intel and Apple Silicon), annotation extraction, OCR for Arabic and Korean, and a `groupdocs-parser` command line. [Download the wheels](https://releases.groupdocs.com/parser/python-net/) from releases.groupdocs.com; PyPI follows once it raises the package's file-size limit. [Release notes](https://releases.groupdocs.com/parser/python-net/release-notes/).
+* **NEW:** GroupDocs.Parser for Python via .NET 26.10: engine 26.8 with the .NET 10 runtime embedded, Python 3.5 - 3.14 on Windows, Linux and macOS (Intel and Apple Silicon), annotation extraction, OCR for Arabic and Korean, and a `groupdocs-parser` command line. Install it with `pip install groupdocs-parser-net` from [PyPI](https://pypi.org/project/groupdocs-parser-net/26.10.0/). [Release notes](https://releases.groupdocs.com/parser/python-net/release-notes/).
 * Published [GroupDocs.Parser 26.10](https://www.nuget.org/packages/GroupDocs.Parser/) for .NET on NuGet: a .NET Framework 4.8 build, external resources no longer loaded by default, and fixes for text extraction from some PDF and EML files. [Release notes](https://releases.groupdocs.com/parser/net/release-notes/).
 * The [GroupDocs.Parser MCP server](https://github.com/groupdocs-parser/GroupDocs.Parser.Mcp) lets AI agents extract text, tables, images, metadata and barcodes **locally**, from a Docker image. [Get started](https://docs.groupdocs.com/parser/mcp/).
 
