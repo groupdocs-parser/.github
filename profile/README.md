@@ -18,7 +18,7 @@
 ## Latest Parser News & Updates
 * **NEW:** GroupDocs.Parser for Python via .NET 26.10: engine 26.8 with the .NET 10 runtime embedded, Python 3.5 - 3.14 on Windows, Linux and macOS (Intel and Apple Silicon), annotation extraction, OCR for Arabic and Korean, and a `groupdocs-parser` command line. Install it with `pip install groupdocs-parser-net` from [PyPI](https://pypi.org/project/groupdocs-parser-net/26.10.0/). [Release notes](https://releases.groupdocs.com/parser/python-net/release-notes/).
 * Published [GroupDocs.Parser 26.10](https://www.nuget.org/packages/GroupDocs.Parser/) for .NET on NuGet: a .NET Framework 4.8 build, external resources no longer loaded by default, and fixes for text extraction from some PDF and EML files. [Release notes](https://releases.groupdocs.com/parser/net/release-notes/).
-* The [GroupDocs.Parser MCP server](https://github.com/groupdocs-parser/GroupDocs.Parser.Mcp) lets AI agents extract text, tables, images, metadata and barcodes **locally**, from a Docker image. [Get started](https://docs.groupdocs.com/parser/mcp/).
+* The [GroupDocs.Parser MCP server](https://github.com/groupdocs-parser/GroupDocs.Parser.Mcp) lets AI agents extract text, tables, images, metadata and barcodes **locally**, from a Docker image. [Get started](https://products.groupdocs.com/parser/mcp/).
 
 ## Supported Platforms & Repository Groups
 
@@ -95,14 +95,16 @@ Let AI agents read documents through the GroupDocs engine, **locally over MCP**:
 * **[GroupDocs.Parser.Mcp.Tests](https://github.com/groupdocs-parser/GroupDocs.Parser.Mcp.Tests)**: Integration suite that verifies every published release.
 
 ```bash
-# The server ships as a Docker image (linux/amd64 and linux/arm64); then ask your agent:
+# Install and run in one command (.NET 10; one package per platform), then ask your agent:
+dnx GroupDocs.Parser.Mcp --yes
+# or the Docker image (linux/amd64 and linux/arm64):
 docker run --rm -i -v $(pwd)/documents:/data ghcr.io/groupdocs-parser/parser-net-mcp:latest
 ```
 
 > "Pull the line items table out of invoice.pdf as Markdown."
 > "Are there any QR codes in shipping-label.png? If so, what do they decode to?"
 
-[MCP documentation](https://docs.groupdocs.com/parser/mcp/) | [Docker](https://github.com/orgs/groupdocs-parser/packages/container/package/parser-net-mcp) | [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-parser/groupdocs-parser-mcp)
+[Product page](https://products.groupdocs.com/parser/mcp/) | [MCP documentation](https://docs.groupdocs.com/parser/mcp/) | [NuGet](https://www.nuget.org/packages/GroupDocs.Parser.Mcp) | [Docker](https://github.com/orgs/groupdocs-parser/packages/container/package/parser-net-mcp) | [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.groupdocs-parser/groupdocs-parser-mcp) | [All GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/)
 
 ## Business Use-Cases
 - **Invoice and receipt data extraction:** pull totals, dates, vendors and line items with templates.
